@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My-Orders</title>
+    <!-- bs-cdn  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous"/>
+
+    <!-- js-cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+    <!-- fd-link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- external css -->
+     <link rel="stylesheet" href="./style-order.css">
+</head>
+<body>
+    <!-- navbar section start -->
+
+    <nav class="navbar navbar-expand-lg bg-body-secondary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"><i class="fa-brands fa-blogger-b fs-4 text-info"></i> OnShop</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active site-ani" aria-current="page" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link site-ani" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link site-ani" href="#about">Help</a>
+            </li>
+        </ul>
+        <div class="input-group border border-black w-25 me-2 rounded-3">
+            <form class="d-flex" role="search">
+                <select name="item" id="item" class="border-0 rounded-start-3 w-25">
+                    <option value="item">ALL</option>
+                    <option value="item">New Arrivals</option>
+                    <option value="item">Popular Items</option>
+                    <option value="item">Mobile</option>
+                    <option value="item">Fashion</option>
+                </select>
+                <input class="form-control border-0" type="search" placeholder="Search" aria-label="Search"/>
+                <button class="btn btn-outline-info  border-0 rounded-0 rounded-end-3" type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </form>
+        </div>    
+          <ul class="navbar-nav mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link site-ani" href="./signin.html"><i class="fa-solid fa-user"></i> Sign In</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link site-ani1" href="#"><i class="fa-solid fa-heart"></i></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link site-ani" href="./cart-summary.html"><i class="fa-solid fa-cart-shopping"></i></a>
+                </li>
+            </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- navbar section end -->
+    <div class="container-fluid body-ho">
+    <div class="row">
+        <div class="col-lg-3 col-12">
+            <div class="mt-5">
+                <a class="sidebar ps-5 pe-5 ms-5 p-2 rounded-pill border-0 text-secondary text-decoration-none" href="./signin.html"><i class="fa-solid fa-user pe-4"></i> My Profile</a>
+            </div>
+            <div class="mt-4 w-100">
+                <a class="sidebar ps-5 pe-5 p-2 ms-5 rounded-pill border-0 text-secondary text-decoration-none" href="./my-order.html"><i class="fa-regular fa-file-lines pe-4"></i> My Orders</a>
+            </div>
+            <div class="mt-4 w-100">
+                <a class="sidebar ps-5 pe-5 p-2 ms-5 text-decoration-none rounded-pill border-0 text-secondary"><i class="fa-solid fa-headphones pe-4"></i> Customer Care</a>
+            </div>
+            <div class="mt-4 w-100">
+                <a class="sidebar ps-5 pe-5 ms-5 text-decoration-none p-2 rounded-pill border-0 text-secondary"><i class="fa-solid fa-wallet pe-4"></i> Saved cards</a>
+            </div>
+            <div class="mt-4 w-100">
+                <a class="sidebar ps-5 pe-5 ms-5 text-decoration-none p-2 rounded-pill border-0 text-secondary"><i class="fa-solid fa-cart-arrow-down pe-4"></i> Pending payments</a>
+            </div>
+            <div class="mt-4 w-100">
+                <a class="sidebar ps-5 pe-5 ms-5 text-decoration-none p-2 rounded-pill border-0 text-secondary"><i class="fa-solid fa-gift pe-4"></i> Gift cards</a>
+            </div>
+        </div>
+        <div class="col-lg-9 col-12">
+            <div class="mt-5 d-flex">
+                <a href="./index.html" class="text-decoration-none text-dark">Home</a>
+                <p class="fw-bold ps-3 pe-3 text-secondary">></p>
+                <a href="./signin.html" class="text-decoration-none text-dark">My Account</a>
+                <p class="fw-bold ps-3 pe-3 text-secondary">></p>
+                <a href="./my-order.html" class="text-decoration-none text-secondary">My Orders</a>
+            </div>
+
+            <div class="mt-4 border border-secondary-subtle rounded-4 container sidebar2">
+                <div class="me-5 d-flex mt-3">
+                    <ul class="text-warning">
+                        <li>In progress</li>
+                    </ul>
+                    <span class="ps-3 text-secondary"><i class="fa-solid fa-grip-lines-vertical"></i>10 May 2025</span>
+                </div>
+                <div class="mt-3 ms-3 mb-4 row">
+                    <div class="col-lg-2 col-12">
+                        <img src="./images/felirbe-6zO5VKogoZE-unsplash.jpg" alt="No image" class="image">
+                    </div>
+                    <div class="col-lg-10 col-12">
+                        <h6 class="text-danger">Order ID: ABC-6457325</h6>
+                        <p>Nike Air Force 1Low Retro | Size: UK 9 | Color: White/Bison/Black</p>
+                        <p>₹13,995.00 + delivery fee</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4 border border-secondary-subtle rounded-4 container sidebar2">
+                <div class="me-5 d-flex mt-3">
+                    <ul class="text-success">
+                        <li>Delivered</li>
+                    </ul>
+                    <span class="ps-3 text-secondary"><i class="fa-solid fa-grip-lines-vertical"></i>10 May 2025</span>
+                </div>
+                <div class="mt-3 ms-3 mb-4 row">
+                    <div class="col-lg-2 col-12">
+                        <img src="./images/luis-felipe-lins-LG88A2XgIXY-unsplash.jpg" alt="No image" class="image">
+                        <img src="./images/usama-akram-kP6knT7tjn4-unsplash.jpg" alt="No image" class="image mt-lg-3">
+                    </div>
+                    <div class="col-lg-10 col-12">
+                        <div>
+                            <h6 class="text-danger">Order ID: ABC-6457325</h6>
+                            <p>Nike Air Force 1Low Retro | Size: UK 9 | Color: White/Bison/Black</p>
+                            <p>₹13,995.00 + delivery fee</p>
+                        </div>
+                        <div class="mt-5">
+                            <h6 class="text-danger">Order ID: ABC-6457325</h6>
+                            <p>Air Jordan 1Low | Size: UK 9 | Color: Sail/Grey/Hemp/Fire Red</p>
+                            <p>₹8,995.00 + delivery fee</p>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <div class="d-flex justify-content-between mb-3">
+                    <p class="ms-4">Total: 22,990</p>
+                    <button class="btn btn-outline-dark rounded-pill me-4">Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- footer -->
+    <div class="container-fluid bg-dark text-white p-1 text-center mt-5" id="about">
+        <div class="d-flex justify-content-center">
+            <p class="p-2">CONTACT INFO</p>
+            <div class="pt-2">
+                <i class="fa-solid fa-envelope"></i>
+                <i class="fa-brands fa-square-facebook"></i>
+                <i class="fa-brands fa-square-x-twitter"></i>
+                <i class="fa-brands fa-square-instagram"></i>
+            </div>
+        </div>    
+        <p>Copyright © Your Website 2025</p>
+    </div>
+</body>
+</html>

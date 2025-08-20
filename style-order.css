@@ -1,0 +1,20 @@
+.sidebar:hover {
+    background-color: lawngreen;
+    /* color: black; */
+    cursor: pointer;
+    /* box-shadow: 0px 5px 200px #36d1dc; */
+}
+
+.image{
+    width: 150px;
+    height: auto;
+}
+
+.sidebar2:hover{
+    background-color: hsla(230, 12%, 96%, .6);
+    backdrop-filter: blur(16px);
+}
+
+.body-ho:hover{
+    cursor: pointer;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sing-up</title>
+    <!-- bs-link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+    <!-- font-awesome link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- custom css link -->
+    <link rel="stylesheet" href="./style-signup.css">
+
+</head>
+<body class="vh-100 d-flex justify-content-center align-items-center bg-info-subtle">
+    <div class="rounded-4 shadow-lg cont-bg">
+        <div class="row m-0">
+            <div class="col-7 d-flex justify-content-center flex-column p-5">
+            <h3 class="text-info p-4 text-center">Hello, Friend!</h3>
+            <form>
+                <div class="row mb-3">
+                    <!-- <label for="inputname" class="col-sm-2 col-form-label">Username</label> -->
+                    <div class="col-12 w-100">
+                        <input type="text" class="form-control rounded-4 shadow-lg" id="inputname" placeholder="Username">
+                        
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <!-- <label for="inputEmail" class="col-sm-2 col-form-label">Email</label> -->
+                    <div class="col-12 w-100">
+                        <input type="email" class="form-control rounded-4 shadow-lg" id="inputEmail" placeholder="E-mail">
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <!-- <label for="inputPassword" class="col-sm-2 col-form-label">Password</label> -->
+                    <div class="col-12 w-100">
+                        <input type="password" class="form-control rounded-4 shadow-lg" id="inputPassword" placeholder="Password">
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <!-- <label for="inputPassword" class="col-sm-2 col-form-label">Password</label> -->
+                    <div class="col-12 w-100">
+                        <input type="password" class="form-control rounded-4 shadow-lg" id="inputPassword" placeholder="Confirm Password">
+                    </div>
+                </div>
+                <div class="col-12 d-flex justify-content-center">
+                    <div class="form-check">
+                        <input class="form-check-input rounded-circle" type="checkbox" id="gridCheck">
+                        <label class="form-check-label text-info" for="gridCheck">
+                            I've read and agree to <a class="text-primary text-decoration-none" href="#">terms & conditions</a>
+                        </label>
+                    </div>
+                </div>
+                <div class="col-12 p-3 d-flex justify-content-center">
+                    <button type="submit" class="btn btn-outline-info rounded-4"><a href="./otp-verification.html" class="text-decoration-none">CREATE ACCOUNT</a></button>
+                </div>
+            </form>
+            <div class="text-center text-info">
+                <p>Already have an account ? <a class="text-primary text-decoration-none" href="./signin.html">Sign in</a></p>
+            </div>
+            </div>
+            <div class="col-5 d-flex justify-content-center align-items-center flex-column rounded-end-4 side-info">
+                <h3 class="text-white p-2 fw-bold">Glad to see you!</h3>
+                <p class="text-white text-center">We are honored to receive you like your presence is crucial!</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

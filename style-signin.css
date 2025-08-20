@@ -1,0 +1,36 @@
+.side-info{
+     background: linear-gradient(to right, #36d1dc, #5b86e5);
+}
+
+.cont-bg{
+    background-color: hsla(230, 12%, 96%, .6);
+    backdrop-filter: blur(16px);
+}
+
+.side-info>h3:hover{
+    transform: scale(1.1) translateY(-6px);
+    transition: 0.5s ease-in-out;
+}
+
+.site-ani>i:hover{
+    transform: scale(1.1) translateY(-6px);
+    transition: 0.5s ease-in;
+    color: lawngreen;
+}
+
+body{
+    background-image: url(./images/WhatsApp\ Image\ 2025-08-14\ at\ 22.39.43_999032f4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.btn:hover {
+    background-color: lawngreen;
+    color: black;
+    /* box-shadow: 0px 5px 200px #36d1dc; */
+}
+
+.btn-work {
+    color: white;
+    background-color: #36d1dc;
+}

@@ -1,0 +1,39 @@
+.other{
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.main-image{
+    width: 600px;
+    height: auto;
+    cursor: pointer;
+}
+
+body{
+    min-height: 100vh;
+}
+
+.site-ani:hover{
+    transform: scale(1.1) translateY(-6px);
+    transition: 0.5s ease-in;
+    color: blue;
+}
+
+.site-ani1:hover{
+    transform: scale(1.1) translateY(-6px);
+    transition: 0.5s ease-in;
+    color: red;
+}
+
+.btnbag:hover {
+    background-color: lawngreen;
+    color: black;
+    /* box-shadow: 0px 5px 200px #36d1dc; */
+}
+
+.card:hover{
+    background-color: hsla(230, 12%, 96%, .6);
+    backdrop-filter: blur(16px);
+}

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product-Details</title>
+    <!-- bs-cdn  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous"/>
+
+    <!-- js-cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+    <!-- fd-link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- external css -->
+     <link rel="stylesheet" href="./style-detail.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-secondary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><i class="fa-brands fa-blogger-b fs-4 text-info"></i> OnShop</a>
+            <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+            >
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                <a class="nav-link active site-ani" aria-current="page" href="./index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link site-ani" href="#about">About</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link site-ani" href="#about">Help</a>
+                </li>
+            </ul>
+            <div class="input-group border border-black w-25 me-2 rounded-3">
+                <form class="d-flex" role="search">
+                    <select name="item" id="item" class="border-0 rounded-start-3 w-25">
+                        <option value="item">ALL</option>
+                        <option value="item">New Arrivals</option>
+                        <option value="item">Popular Items</option>
+                        <option value="item">Mobile</option>
+                        <option value="item">Fashion</option>
+                    </select>
+                    <input class="form-control border-0" type="search" placeholder="Search" aria-label="Search"/>
+                    <button class="btn btn-outline-info  border-0 rounded-0 rounded-end-3" type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </form>
+            </div>    
+            <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link site-ani" href="./signin.html"><i class="fa-solid fa-user"></i> Sign In</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link site-ani" href="./my-order.html">My Orders</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link site-ani1" href="#"><i class="fa-solid fa-heart"></i></a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link site-ani" href="./cart-summary.html"><i class="fa-solid fa-cart-shopping"></i></a>
+                </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container-fluid">
+        
+    <!-- navbar section end -->
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 col-12 d-flex mt-5 flex-column">
+                <div class="container-fluid mt-5">
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="2500">
+        <img src="./images/AIR+FORCE+1+'07+LV8+1.avif" class="d-block w-100 object-fit-cover" alt="No image">
+        <!-- <div class="carousel-caption d-none d-md-block">
+            <h5>
+                welcome to the 'world'
+            </h5>
+            <p>Always with you.</p>
+        </div> -->
+        </div>
+        <div class="carousel-item" data-bs-interval="2500">
+        <img src="./images/AIR+FORCE+1+'07+LV8+1.avif" class="d-block w-100 object-fit-cover" alt="No image">
+        <!-- <div class="carousel-caption d-none d-md-block">
+            <h5>Lucifer</h5>
+            <p>I'm a devil in my world.</p>
+        </div> -->
+        </div>
+        <div class="carousel-item" data-bs-interval="2500">
+        <img src="./images/OIP (3).webp" class="d-block w-100 object-fit-cover" alt="no image">
+        <!-- <div class="carousel-caption d-none d-md-block">
+            <h5>Third slide label</h5>
+            <p>Some representative placeholder content for the third slide.</p>
+        </div> -->
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+    </div>
+    </div>
+                
+                <!-- <div class="position-relative">
+                    <img class="w-100" src="./images/AIR+FORCE+1+'07+LV8+1.avif" alt="No image">
+                    <span class="position-absolute top-50 end-0 fs-1 text-secondary m-2"><i class="fa-solid fa-angle-right"></i></span>
+                </div> -->
+                <div class="d-flex justify-content-center mt-3 w-100">
+                    <img src="./images/OIP (1).webp" alt="No Image" class="other me-5 rounded">
+                    <img src="./images/OIP (2).webp" alt="No Image" class="other me-5 rounded">
+                    <img src="./images/OIP (3).webp" alt="No Image" class="other me-5 rounded">
+                    <img src="./images/OIP.webp" alt="No Image" class="other rounded">
+                </div>
+            </div>
+            <div class="col-lg-6 col-12 mt-5">
+                <div class="ms-3 mt-3">
+                    <h3>Nike Air Force 1Low Retro</h3>
+                    <span>Men's Shoes</span>
+                    <h4 class="mt-3">MRP: ₹ 13,995.00</h4>
+                    <p class="mb-0 mt-1">Inclusive of all taxes</p>
+                    <p class="mt-0">(Also includes all applicable duties)</p>
+                    <p class="mt-5">Select Size<a class="ms-3 text-decoration-none text-secondary" href="#">Size Guide</a></p>
+                    <div>
+                        <button class="rounded w-25 btn btn-outline-dark m-3 text-decoration-line-through">UK 3.5</button>
+                        <button class="rounded w-25 btn btn-outline-dark m-3 text-decoration-line-through">UK 4.5</button>
+                        <button class="rounded w-25 btn btn-outline-dark m-3">UK 5</button>
+                        <button class="rounded w-25 btn btn-outline-dark m-3">UK 6</button>
+                        <button class="rounded w-25 btn btn-outline-dark m-3 text-decoration-line-through">UK 6.5</button>
+                        <button class="rounded w-25 btn btn-outline-dark m-3">UK 7</button>
+                        <button class="rounded w-25 btn btn-outline-dark m-3">UK 7.5</button>
+                        <button class="rounded w-25 btn btn-outline-dark m-3">UK 8</button>
+                        <button class="rounded w-25 btn btn-outline-dark m-3">UK 9</button>
+                    </div>
+                    <div class="d-flex justify-content-center flex-column align-items-center">
+                        <a href="./cart-summary.html" class="rounded-pill w-50 btn btn-dark mt-5 p-3 btnbag border-0">Add to Bag</a>
+                        <button class="rounded-pill w-50 btn btn-outline-dark mt-3 p-2">Favorite <i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <p class="text-secondary text-center mt-4">This product is excluded from the site promotion and discount</p>
+
+                    <div class="d-flex justify-content-center mt-5 ms-5 flex-column">
+                        <p>This 2002 edition of the Air Force 1 is back. It comes Wrapped in full-grain leather and signature 
+                        color-blocking for a luxe look that's easy to style. And of course, Nike Air cushioning keeps it
+                        true to the original. 
+                        </p>
+                        <div class="mt-3">
+                            <ul>
+                                <li>Color Shown: White/Bison/Black</li>
+                                <li>Style: HJ4323-100</li>
+                                <li>Country/Region of origin: Vietnam</li>
+                            </ul>
+                        </div>
+
+                        <a href="#" class="text-black m-4 site-ani">View Product Details</a>
+
+                        <form class="d-flex mt-3 mb-4" role="search">
+                            <label for="item" class="ms-4 text-black">Deliver & Return</label>
+                            <select name="item" id="item" class="border-0 w-75">
+                                <option value="item"></option>
+                                <option value="item">All purchases are subject to delivery fees.
+                                    Standard delivery 4-9 business days. Orders are processed and delivered Monday-Friday 
+                                    (excluding public holidays).
+                                </option>
+                            </select>
+                        </form>
+                        <hr class="w-75 ms-auto me-auto">
+
+                        <div class="d-flex justify-content-between mt-3">
+                            <h6 class="ms-4">Reviews(1)</h6>
+                            <div>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-between ms-4">
+                            <form class="d-flex mt-2 mb-4" role="search">
+                            <label for="item" class="text-black">Product Info</label>
+                            <select name="item" id="item" class="border-0 w-75">
+                                <option value="item"></option>
+                                <option value="item">All purchases are subject to delivery fees.
+                                    Standard delivery 4-9 business days. Orders are processed and delivered Monday-Friday 
+                                    (excluding public holidays).
+                                </option>
+                            </select>
+                        </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr class="w-100">
+    <div class="container d-flex justify-content-around flex-column my-4">
+        <div class="ms-4">
+            <h5 class="p-4">You Might Also Like</h5>
+        </div>
+        <div class="row">
+            <!-- card-1 start-->
+            <div class="card col-lg-2 me-lg-5 col-12 p-0">
+                <div class="position-relative">
+                <img src="./images/casey-thiebeau-eTg_KfgG9ts-unsplash.jpg" class="card-img-top" alt="...">
+                <p class="position-absolute my-2 top-0 end-0 me-2 rounded-2 ps-2 pe-2 bg-dark text-white">
+                sale
+                     <!-- <span class="visually-hidden">unread messages</span> -->
+                </p>
+                <span class="position-absolute top-0 start-0 m-2"><i class="fa-regular fa-heart"></i></span>
+            </div>
+            <div class="card-body">
+                <h5 class="card-title text-center">Card title</h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                <div class="d-flex justify-content-center"><button type="button" class="btn btn-outline-dark">Add to Cart</button></div>
+                </div>
+            </div>
+            <!-- card-1 end -->
+            <!-- card-2 start -->
+            <div class="card col-lg-2 me-lg-5 col-12 p-0">
+                <div class="position-relative">
+                    <img src="./images/domino-studio-164_6wVEHfI-unsplash.jpg" class="card-img-top" alt="...">
+                    <span class="position-absolute top-0 start-0 m-2"><i class="fa-regular fa-heart"></i></span>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title text-center">Card title</h5>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                    <div class="d-flex justify-content-center"><button type="button" class="btn btn-outline-dark">Add to Cart</button></div>
+                    </div>
+            </div>
+                <!-- card-2 end -->
+                <!-- card-3 start -->
+                <div class="card col-lg-2 col-12 me-lg-5 p-0">
+                    <div class="position-relative">
+                        <img src="./images/felirbe-6zO5VKogoZE-unsplash.jpg" class="card-img-top" alt="...">
+                        <p class="position-absolute my-2 top-0 end-0 me-2 rounded-2 ps-2 pe-2 bg-dark text-white">
+                            sale
+                        <!-- <span class="visually-hidden">unread messages</span> -->
+                        </p>
+                        <span class="position-absolute top-0 start-0 m-2"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title text-center">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                                <!--<div class="d-flex justify-content-center align-items-center p-3">
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                </div> -->
+                        <div class="d-flex justify-content-center"><button type="button" class="btn btn-outline-dark">Add to Cart</button></div>
+                    </div>
+                </div>
+                <!-- card-3 end -->
+                <!-- card-4 start -->
+                <div class="card col-lg-2 col-12 p-0 me-lg-5">
+                    <div class="position-relative">
+                        <img src="./images/maksim-larin-ezdrvzA1hZw-unsplash.jpg" class="card-img-top" alt="...">
+                        <span class="position-absolute top-0 start-0 m-2"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title text-center">Card title</h5>
+                        <p class="card-text ">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                                <!--<div class="d-flex justify-content-center align-items-center p-3">
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                </div> -->
+                        <div class="d-flex justify-content-center"><button type="button" class="btn btn-outline-dark">Add to Cart</button></div>
+                        </div>
+                </div>
+            <!-- card-4 end -->
+            <!-- card 5 start -->
+                <div class="card col-lg-2 col-12 p-0">
+                    <div class="position-relative">
+                        <img src="./images/shoe-close-up-footwear-57421.jpg" class="card-img-top" alt="...">
+                        <span class="position-absolute top-0 start-0 m-2"><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title text-center">Card title</h5>
+                        <p class="card-text ">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                                <!--<div class="d-flex justify-content-center align-items-center p-3">
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                </div> -->
+                        <div class="d-flex justify-content-center"><button type="button" class="btn btn-outline-dark">Add to Cart</button></div>
+                        </div>
+                </div>
+            <!-- card 5 end -->
+        </div>
+    </div>
+    <div class="container-fluid bg-dark text-white p-2 text-center" id="about">
+        <div class="d-flex justify-content-center">
+            <p class="p-2">CONTACT INFO</p>
+            <div class="pt-2">
+                <i class="fa-solid fa-envelope"></i>
+                <i class="fa-brands fa-square-facebook"></i>
+                <i class="fa-brands fa-square-x-twitter"></i>
+                <i class="fa-brands fa-square-instagram"></i>
+            </div>
+        </div>    
+        <p>Copyright © Your Website 2025</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,8 @@
+.btn-bg:hover{
+    background-color: lawngreen;
+    color: black;
+}
+
+.body-ho:hover{
+    cursor: pointer;
+}

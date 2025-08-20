@@ -1,0 +1,44 @@
+.site-ani:hover{
+    transform: scale(1.1) translateY(-6px);
+    transition: 0.5s ease-in;
+    color: blue;
+}
+
+.site-ani1:hover{
+    transform: scale(1.1) translateY(-6px);
+    transition: 0.5s ease-in;
+    color: red;
+}
+
+.heart-ani:hover{
+    color: red;
+}
+
+/* body{
+    background-color: hsla(230, 12%, 96%, .6);
+    backdrop-filter: blur(16px);
+} */
+
+.card{
+    background-color: hsla(230, 12%, 96%, .6);
+    backdrop-filter: blur(16px);
+    border: none;
+    box-shadow: 5px 5px 10px grey;
+}
+
+.card:hover{
+    background-color: hsl(133, 61%, 91%);
+    backdrop-filter: blur(16px);
+}
+
+/* .cart-text>a{
+    color: black;
+}
+
+.cart-text>a:hover{
+    color: white;
+} */
+
+body{
+    cursor: pointer;
+}
