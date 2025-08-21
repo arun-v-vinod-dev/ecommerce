@@ -42,3 +42,8 @@
 body{
     cursor: pointer;
 }
+
+.card-ho:hover{
+    transform: scale(1.01) translateY(-6px);
+    transition: 0.5s ease-in;
+}
